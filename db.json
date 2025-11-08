@@ -1,0 +1,40 @@
+{
+  "pets": [
+    {
+      "id": 1,
+      "nome": "Rex",
+      "especie": "Cão",
+      "raca": "Labrador",
+      "idade": 3,
+      "status": "ativo",
+      "observacoes": "Muito brincalhão e carinhoso"
+    },
+    {
+      "id": 2,
+      "nome": "Mimi",
+      "especie": "Gato",
+      "raca": "Persa",
+      "idade": 2,
+      "status": "ativo",
+      "observacoes": "Gosta de sonecas"
+    },
+    {
+      "id": 3,
+      "nome": "Buddy",
+      "especie": "Cão",
+      "raca": "Golden Retriever",
+      "idade": 5,
+      "status": "ativo",
+      "observacoes": "Ótimo com crianças"
+    },
+    {
+      "nome": "aaaaaa",
+      "especie": "aaaaa",
+      "raca": "aaaaa",
+      "idade": 12,
+      "status": "ativo",
+      "observacoes": "aaaa",
+      "id": 4
+    }
+  ]
+}
